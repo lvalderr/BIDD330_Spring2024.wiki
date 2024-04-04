@@ -5,7 +5,6 @@ HW1
 [GitHub/Wiki Link: Module 1](https://github.com/lvalderr/BIDD330_Spring2024/wiki/Module-1:-Intro-to-Power-BI,-Tableau,-&-Jupyter-Notebook)
 [Link to Published BIDD330 HW1 lvalde - Power BI Report](https://app.powerbi.com/groups/777f92d5-bef3-4145-92de-7ca2a66d192b/reports/8242aaf0-114f-4544-8dd3-48ebf0facb8c/ReportSection?experience=power-bi)
 
-# Introduction to Power BI
 ## Introduction
 This technical manual document describes the process of creating a Power BI dashboard report for Black_Unemployment database. The steps covered in this document are 1) Identifying the Database, 2) Power BI File Setup, 3) Dashboard Development, and 4) Publishing the Report.
 ## Identifying the Database
