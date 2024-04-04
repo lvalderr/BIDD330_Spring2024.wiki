@@ -1,2 +1,52 @@
-Placeholder for my documentation for pbi, Jupyter notebook, and Tableau
+Luis Valderrama
+April 4, 2024
+BIDD 330 A Sp 24
+HW1
+[GitHub/Wiki Link: Module 1](https://github.com/lvalderr/BIDD330_Spring2024/wiki/Module-1:-Intro-to-Power-BI,-Tableau,-&-Jupyter-Notebook)
+[Link to Published BIDD330 HW1 lvalde - Power BI Report](https://app.powerbi.com/groups/777f92d5-bef3-4145-92de-7ca2a66d192b/reports/8242aaf0-114f-4544-8dd3-48ebf0facb8c/ReportSection?experience=power-bi)
 
+# Introduction to Power BI
+## Introduction
+This technical manual document describes the process of creating a Power BI dashboard report for Black_Unemployment database. The steps covered in this document are 1) Identifying the Database, 2) Power BI File Setup, 3) Dashboard Development, and 4) Publishing the Report.
+## Identifying the Database
+The first step in this project is to identify the database, data tables and views that will need to be brought into Power BI to create visualizations. Figure 1 shows the Black_Unemployment database and its tables. 
+### Power BI File Set Up
+1. Create the Power BI file by opening the application.
+2. Name the file in accordance with the naming conventions to which in this case the file name is BIDD330 HW1 lvalde.
+3. Sign on to Power BI using my UW student credentials.
+## Dashboard Development
+This step involves getting the data from SQL Server, loading the database objects to the data model, creating measures, and developing the visuals.
+Getting the Data
+1.	Go to Get Data from the top menu. 
+2.	Select SQL Server
+3.	Enter the Server name and optionally enter the Database name.
+4.	Select the Database Objects.
+5.	Load the data. Optionally, you could Transform and then load the data.
+Figure 2 shows the steps outlined above.
+Data Tables
+•	DimCountry. This table provides Country information.
+•	DimDate. This table provides data such as short date, day, and month name, first of the month and last of the year. 
+•	DimState. This table provides State information.
+•	FactCovid. This table provides covid related information.
+•	FactUnemployment. This table provides information such as filed week end, reflecting week ended and state.
+•	Project Measures. This table stores measures created to develop metrics that are later added to the visuals.
+Figure 3 shows the collection of tables that were acquired from the Black_Unemployment database.
+### Data Model
+The Data Model for this project as shown in figure 4 shows the dim tables joined to the fact tables. The joins are as follows:
+•	FactCovid is joined to DimCountry on Country_Region and Country respectively.
+•	FactCovid is joined to DimDate on Updated and TheDate respectively.
+•	FactUnemployment is joined to DimDate on Filed Week Ended and TheDate respectively.
+•	FactUnemployment is joined to DimState on State and State respectively.
+Note that the relationship between the dim tables and fact tables are one-to-many.
+#### Visuals
+As shown in figure 5 the visuals selected for this project are donut charts, cards, and slicers.
+•	The donut chart is used to compare the various count of rows to the grand total of rows which is presented in the center of the chart by way of a card visual.
+•	The Card visuals depict the KPIs for this project such as count of countries, state, and number of months.
+•	The Slicers visual elements allow to filter the data. In this project slicers were used to filter country, state, and date.
+•	Other elements such as logo (not depicted in this document), and text box were used in this project to identify class information, due date, and analyst name.
+## Publishing Dashboard Report
+The last step in the process is publishing the report. To publish the report, go to Publish from the top menu and select the destination to publish the report to which in this case the destination is BIDD 330 Spring 2024 as shown in figure 6. 
+
+Click [BIDD330 HW1 lvalde - Power BI](https://app.powerbi.com/groups/777f92d5-bef3-4145-92de-7ca2a66d192b/reports/8242aaf0-114f-4544-8dd3-48ebf0facb8c/ReportSection?experience=power-bi) link to view the published report as shown in figure 7.
+Summary
+To recap, this technical manual document describes the process of creating a Power BI dashboard report for Black_Unemployment database. The steps covered in this document were 1) Identifying the Database, 2) Power BI File Setup, 3) Dashboard Development, and 4) Publishing the Report.
