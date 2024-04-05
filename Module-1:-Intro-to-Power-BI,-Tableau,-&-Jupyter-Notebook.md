@@ -45,7 +45,7 @@ Figure 3 shows the collection of tables that were acquired from the Black_Unempl
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod1Figures/Figure3.png)
 
 ### Project Measures (DAX)
-`
+```
 DimCountry Total Row Count = 
 VAR total = CALCULATE(COUNTROWS(DimCountry))
 RETURN IF( total = BLANK(),0,total)
@@ -104,7 +104,7 @@ VAR totalrowcount = CALCULATE(
     +[DimCountry Total Row Count]
 )
 RETURN totalrowcount
-`
+```
 ### Data Model
 The Data Model for this project as shown in figure 4 shows the dim tables joined to the fact tables. The joins are as follows:  
 •	**FactCovid** is joined to **DimCountry** on **Country_Region** and **Country** respectively.  
