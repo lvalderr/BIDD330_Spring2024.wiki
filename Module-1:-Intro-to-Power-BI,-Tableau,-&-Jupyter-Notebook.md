@@ -57,6 +57,9 @@ As shown in figure 5 the visuals selected for this project are donut charts, car
 •	The Card visuals depict the KPIs for this project such as count of countries, state, and number of months.
 •	The Slicers visual elements allow to filter the data. In this project slicers were used to filter country, state, and date.
 •	Other elements such as logo (not depicted in this document), and text box were used in this project to identify class information, due date, and analyst name.
+
+https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod1Figures/Figure5.png
+
 ## Publishing Dashboard Report
 The last step in the process is publishing the report. To publish the report, go to Publish from the top menu and select the destination to publish the report to which in this case the destination is BIDD 330 Spring 2024 as shown in figure 6. 
 
