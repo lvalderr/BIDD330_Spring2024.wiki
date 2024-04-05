@@ -1,4 +1,4 @@
-Luis Valderrama
+![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/Figures/Figure1.png)Luis Valderrama
 April 4, 2024
 BIDD 330 A Sp 24
 HW1
