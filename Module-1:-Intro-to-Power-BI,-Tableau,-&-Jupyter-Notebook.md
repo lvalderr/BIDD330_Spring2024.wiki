@@ -38,6 +38,9 @@ Data Tables
 •	FactUnemployment. This table provides information such as filed week end, reflecting week ended and state.
 •	Project Measures. This table stores measures created to develop metrics that are later added to the visuals.
 Figure 3 shows the collection of tables that were acquired from the Black_Unemployment database.
+
+![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod1Figures/Figure3.png)
+
 ### Data Model
 The Data Model for this project as shown in figure 4 shows the dim tables joined to the fact tables. The joins are as follows:
 •	FactCovid is joined to DimCountry on Country_Region and Country respectively.
