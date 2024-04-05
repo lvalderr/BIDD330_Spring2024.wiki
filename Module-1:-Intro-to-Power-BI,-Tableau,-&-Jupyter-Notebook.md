@@ -44,6 +44,67 @@ Figure 3 shows the collection of tables that were acquired from the Black_Unempl
 
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod1Figures/Figure3.png)
 
+### Project Measures (DAX)
+`
+DimCountry Total Row Count = 
+VAR total = CALCULATE(COUNTROWS(DimCountry))
+RETURN IF( total = BLANK(),0,total)
+
+DimDate Total Month Count = 
+VAR _start = STARTOFYEAR( FactCovid[Updated]) -1
+VAR _end = ENDOFMONTH( FactCovid[Updated])
+VAR MonthCount = DATEDIFF( _start, _end, MONTH ) + 1
+RETURN IF (MonthCount = BLANK(),0,MonthCount)
+
+DimDate Total Row Count = 
+VAR dimdaterow = COUNTROWS(DimDate)
+RETURN dimdaterow
+
+DimState States Count = 
+VAR statecount = CALCULATE(COUNT(DimState[State]))
+RETURN statecount
+
+DimState Total Row Count = 
+VAR total = CALCULATE(COUNTROWS(DimState))
+RETURN IF( total = BLANK(),0,total)
+
+FactCovid Country Count = 
+VAR countCountry = CALCULATE(COUNT(FactCovid[Country_Region]))
+RETURN IF(countCountry = BLANK(),0,countCountry)
+
+FactCovid Country Distinct Count = 
+VAR countCountry = CALCULATE(DISTINCTCOUNT(FactCovid[Country_Region]))
+RETURN IF(countCountry = BLANK(),0,countCountry)
+
+FactCovid States Distinct Count = 
+VAR statecount = CALCULATE(DISTINCTCOUNT(DimState[State]))
+RETURN statecount
+
+FactCovid Total Row Count = 
+VAR binngRow = COUNTROWS(FactCovid)
+RETURN binngRow
+
+FactUnemployment Total Row Count = 
+VAR unemploymentcount =
+    COUNTROWS (
+        FILTER (
+            FactCovid, --when there is a match from this table
+            CONTAINS ( FactUnemployment, [State], FactCovid[Admin_Region_1] ) --otherwizard return 0
+        )
+    )
+RETURN
+    IF(unemploymentcount = BLANK(),0,unemploymentcount)
+
+Total Row Count of Entrie Dashboard = 
+VAR totalrowcount = CALCULATE(
+    [FactCovid Total Row Count]
+    +[FactUnemployment Total Row Count]
+    +[DimDate Total Row Count]
+    +[DimState Total Row Count]
+    +[DimCountry Total Row Count]
+)
+RETURN totalrowcount
+`
 ### Data Model
 The Data Model for this project as shown in figure 4 shows the dim tables joined to the fact tables. The joins are as follows:  
 •	**FactCovid** is joined to **DimCountry** on **Country_Region** and **Country** respectively.  
