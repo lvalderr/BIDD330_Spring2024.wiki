@@ -1,8 +1,8 @@
-Luis Valderrama
-April 4, 2024
-BIDD 330 A Sp 24
-HW1
-[GitHub/Wiki Link: Module 1](https://github.com/lvalderr/BIDD330_Spring2024/wiki/Module-1:-Intro-to-Power-BI,-Tableau,-&-Jupyter-Notebook)
+Luis Valderrama  
+April 4, 2024  
+BIDD 330 A Sp 24  
+HW1  
+[GitHub/Wiki Link: Module 1](https://github.com/lvalderr/BIDD330_Spring2024/wiki/Module-1:-Intro-to-Power-BI,-Tableau,-&-Jupyter-Notebook)  
 [Link to Published BIDD330 HW1 lvalde - Power BI Report](https://app.powerbi.com/groups/777f92d5-bef3-4145-92de-7ca2a66d192b/reports/8242aaf0-114f-4544-8dd3-48ebf0facb8c/ReportSection?experience=power-bi)
 
 ## Introduction
@@ -30,14 +30,14 @@ Figure 2 shows the steps outlined above.
 
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod1Figures/Figure2.png)
 
-Data Tables
-•	DimCountry. This table provides Country information.
-•	DimDate. This table provides data such as short date, day, and month name, first of the month and last of the year. 
-•	DimState. This table provides State information.
-•	FactCovid. This table provides covid related information.
-•	FactUnemployment. This table provides information such as filed week end, reflecting week ended and state.
-•	Project Measures. This table stores measures created to develop metrics that are later added to the visuals.
-Figure 3 shows the collection of tables that were acquired from the Black_Unemployment database.
+### Data Tables
+•	DimCountry. This table provides Country information.  
+•	DimDate. This table provides data such as short date, day, and month name, first of the month and last of the year.  
+•	DimState. This table provides State information.  
+•	FactCovid. This table provides covid related information.  
+•	FactUnemployment. This table provides information such as filed week end, reflecting week ended and state.  
+•	Project Measures. This table stores measures created to develop metrics that are later added to the visuals.  
+Figure 3 shows the collection of tables that were acquired from the Black_Unemployment database.  
 
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod1Figures/Figure3.png)
 
