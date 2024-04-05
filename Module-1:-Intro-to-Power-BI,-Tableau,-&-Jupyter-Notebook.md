@@ -25,6 +25,7 @@ Getting the Data
 4.	Select the Database Objects.
 5.	Load the data. Optionally, you could Transform and then load the data.
 Figure 2 shows the steps outlined above.
+![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/Figures/Figure2.png)
 Data Tables
 •	DimCountry. This table provides Country information.
 •	DimDate. This table provides data such as short date, day, and month name, first of the month and last of the year. 
