@@ -48,6 +48,9 @@ The Data Model for this project as shown in figure 4 shows the dim tables joined
 •	FactUnemployment is joined to DimDate on Filed Week Ended and TheDate respectively.
 •	FactUnemployment is joined to DimState on State and State respectively.
 Note that the relationship between the dim tables and fact tables are one-to-many.
+
+https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod1Figures/Figure4.png
+
 #### Visuals
 As shown in figure 5 the visuals selected for this project are donut charts, cards, and slicers.
 •	The donut chart is used to compare the various count of rows to the grand total of rows which is presented in the center of the chart by way of a card visual.
