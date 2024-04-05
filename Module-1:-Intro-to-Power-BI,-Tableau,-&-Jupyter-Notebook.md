@@ -6,7 +6,7 @@ HW1
 [Link to Published BIDD330 HW1 lvalde - Power BI Report](https://app.powerbi.com/groups/777f92d5-bef3-4145-92de-7ca2a66d192b/reports/8242aaf0-114f-4544-8dd3-48ebf0facb8c/ReportSection?experience=power-bi)
 
 ## Introduction
-This technical manual document describes the process of creating a Power BI dashboard report for **Black_Unemployment** database. The steps covered in this document are 1) Identifying the Database, 2) Power BI File Setup, 3) Dashboard Development, and 4) Publishing the Report.
+This technical manual document describes the process of creating a Power BI dashboard report for Black_Unemployment database. The steps covered in this document are 1) Identifying the Database, 2) Power BI File Setup, 3) Dashboard Development, and 4) Publishing the Report.
 
 ## Identifying the Database
 The first step in this project is to identify the database, data tables and views that will need to be brought into Power BI to create visualizations. Figure 1 shows the Black_Unemployment database and its tables. 
