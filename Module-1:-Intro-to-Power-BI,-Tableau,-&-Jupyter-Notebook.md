@@ -2,7 +2,6 @@ Luis Valderrama
 April 4, 2024  
 BIDD 330 A Sp 24  
 HW1  
-[GitHub/Wiki Link: Module 1](https://github.com/lvalderr/BIDD330_Spring2024/wiki/Module-1:-Intro-to-Power-BI,-Tableau,-&-Jupyter-Notebook)  
 [Link to Published BIDD330 HW1 lvalde - Power BI Report](https://app.powerbi.com/groups/777f92d5-bef3-4145-92de-7ca2a66d192b/reports/8242aaf0-114f-4544-8dd3-48ebf0facb8c/ReportSection?experience=power-bi)
 
 # Introduction to Power BI
