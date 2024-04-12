@@ -41,25 +41,25 @@ In my opinion, color plays a pivotal role in data visualization. Colors evoke em
 5.	Between Power BI and Tableau, which performs better with large data size, and complex measures?
 
 ## Differences between Power BI and Tableau
-1.	Ease of Use:
-* o	Power BI is known to be user-friendly, its adaptability, and suitability to prioritize performance without technical complexities.
-* o	Tableau provides more customization options and visually driven insights.
-2.	Data Handling Performance:
-* o	Power BI uses DAX (Data Analysis Expressions) for calculating and measuring columns.
-* o	Tableau relies on MDX (Multidimensional Expressions) for measures and dimensions.
-* o	Power BI is well-suited for organizations using Microsoft technologies, business analysts, and small to medium-sized businesses.
-* o	Tableau is preferred for handling large datasets, creating complex visualizations, and integrating with various data sources.
-3.	Integration:
-* o	Power BI integrates easily with other Microsoft products, making it convenient for organizations using Microsoft tools.
-* o	Tableau excels in cloud integration and offers flexibility in connecting to various data sources.
-4.	Community, Support and Popularity:
-* o	Both tools have active communities and extensive online resources.
-* o	Power BI has a strong community due to its association with Microsoft.
-* o	Tableau has a user base that is dedicated, and a vast network of tutorials and user groups.
-* o	Power BI is the most popular BI tool, followed closely by Tableau. [Power BI, Tableau ratings (external link to Datacamp)](https://www.datacamp.com/blog/power-bi-vs-tableau-which-one-should-you-choose).
+1.	Ease of Use:  
+ o	Power BI is known to be user-friendly, its adaptability, and suitability to prioritize performance without technical complexities.  
+ o	Tableau provides more customization options and visually driven insights.  
+2.	Data Handling Performance:  
+ o	Power BI uses DAX (Data Analysis Expressions) for calculating and measuring columns.  
+ o	Tableau relies on MDX (Multidimensional Expressions) for measures and dimensions.  
+ o	Power BI is well-suited for organizations using Microsoft technologies, business analysts, and small to medium-sized businesses.  
+ o	Tableau is preferred for handling large datasets, creating complex visualizations, and integrating with various data sources.  
+3.	Integration:  
+ o	Power BI integrates easily with other Microsoft products, making it convenient for organizations using Microsoft tools.  
+ o	Tableau excels in cloud integration and offers flexibility in connecting to various data sources.  
+4.	Community, Support and Popularity:  
+ o	Both tools have active communities and extensive online resources.  
+ o	Power BI has a strong community due to its association with Microsoft.  
+ o	Tableau has a user base that is dedicated, and a vast network of tutorials and user groups.  
+ o	Power BI is the most popular BI tool, followed closely by Tableau. [Power BI, Tableau ratings (external link to Datacamp)](https://www.datacamp.com/blog/power-bi-vs-tableau-which-one-should-you-choose).
 5.	Cost:
-* o	Power BI offers a free version (Power BI Desktop) and paid plans (Power BI Pro and Premium).
-* o	Tableau has a higher upfront cost but offers a free public version (Tableau Public) and paid licenses (Tableau Creator, Explorer, and Viewer).
+ o	Power BI offers a free version (Power BI Desktop) and paid plans (Power BI Pro and Premium).  
+ o	Tableau has a higher upfront cost but offers a free public version (Tableau Public) and paid licenses (Tableau Creator, Explorer, and Viewer).  
 
 ## Summary
 To recap, these insights highlight the power of data visualization. Using multiple graphs enhances clarity, sorting data aids in identifying trends, and color choices can either focus attention or compete for it. As we explore these concepts, we gain valuable tools for effective communication through visual storytelling. In the dynamic world of business intelligence, choosing the right tool can significantly impact data analysis and decision-making. Power BI and Tableau stand out as two prominent players, each with their unique strengths.
