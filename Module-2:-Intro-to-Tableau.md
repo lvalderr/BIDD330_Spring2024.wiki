@@ -7,7 +7,7 @@ HW2
 # Introduction to Tableau
 
 ## Intro
-In the dynamic world of business intelligence, choosing the right tool can significantly impact data analysis and decision-making. **Power BI** and **Tableau** stand out as two prominent players, each with its unique strengths. This document addresses some of the basic differences between Power BI and Tableau in addition to some interesting subjects regarding visualization I recently explored in **StoryTellingWithData.com** blog.
+In the dynamic world of business intelligence, choosing the right tool can significantly impact data analysis and decision-making. **Power BI** and **Tableau** stand out as two prominent players, each with its unique strengths. This document addresses some of the basic differences between Power BI and Tableau in addition to some interesting subjects regarding visualization I recently explored in [StoryTellingWithData.com](https://www.storytellingwithdata.com/blog) blog.
 
 ## What I learned
 The three topics reviewed in [StoryTellingWithData.com](https://www.storytellingwithdata.com/blog) blog include: _It’s Okay to Use Multiple Graphs, Order In The Sort,_ and _Use Color To Focus or To Compete for Attention_.  
