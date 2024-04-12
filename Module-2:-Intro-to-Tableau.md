@@ -2,7 +2,6 @@ Luis Valderrama
 April 11, 2024  
 BIDD 330 A Sp 24  
 HW2  
-[GitHub/Wiki Link: Module 2](https://github.com/lvalderr/BIDD330_Spring2024/wiki/Module-2:-Intro-to-Tableau)
 
 # Introduction to Tableau
 
