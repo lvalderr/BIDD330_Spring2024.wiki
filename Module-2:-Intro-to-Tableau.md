@@ -33,7 +33,7 @@ In my opinion, color plays a pivotal role in data visualization. Colors evoke em
 # Questions for Guest Speaker
 1.	Why is data visualization important?
 2.	What is the primary difference between Tableau and traditional BI tools?
-3.	What criteria should be considered when selecting a visualization solution? Does it depend on the industry, data size, or what other factors?
+3.	What criteria should be considered when selecting a visualization solution? is it driven by data size, or what other factors?
 4.	In your experience, which formula expression language, DAX/MDX is user-friendly, and efficient?
 5.	Between Power BI and Tableau, which performs better with large data size, and complex measures?
 
