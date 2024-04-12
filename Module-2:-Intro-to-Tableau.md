@@ -32,13 +32,6 @@ There are several ways to capture attention, the two techniques found to be most
 
 In my opinion, color plays a pivotal role in data visualization. Colors evoke emotion, build connections with the audience, create a story, highlight important aspects of the data, influences perception and depth, makes the data stand out. Note that colors can also be a limitation for individuals with color blindness. It is important to take this into consideration and consider using shapes as an alternative.  
 
-## Questions for Guest Speaker
-1.	Why is data visualization important?
-2.	What is the primary difference between Tableau and traditional BI tools?
-3.	What criteria should be considered when selecting a visualization solution? is it driven by data size, or what other factors?
-4.	In your experience, which formula expression language, DAX/MDX is user-friendly, and efficient?
-5.	Between Power BI and Tableau, which performs better with large data size, and complex measures?
-
 ## Differences between Power BI and Tableau
 1.	**Ease of Use:**  
  o	**Power BI** is known to be user-friendly, its adaptability, and suitability to prioritize performance without technical complexities.  
@@ -59,6 +52,13 @@ In my opinion, color plays a pivotal role in data visualization. Colors evoke em
 5.	**Cost:**
  o	**Power BI** offers a free version (Power BI Desktop) and paid plans (Power BI Pro and Premium).  
  o	**Tableau** has a higher upfront cost but offers a free public version (Tableau Public) and paid licenses (Tableau Creator, Explorer, and Viewer).  
+
+## Questions for Guest Speaker
+1.	Why is data visualization important?
+2.	What is the primary difference between Tableau and traditional BI tools?
+3.	What criteria should be considered when selecting a visualization solution? is it driven by data size, or what other factors?
+4.	In your experience, which formula expression language, DAX/MDX is user-friendly, and efficient?
+5.	Between Power BI and Tableau, which performs better with large data size, and complex measures?
 
 ## Summary
 To recap, these insights highlight the power of data visualization. Using multiple graphs enhances clarity, sorting data aids in identifying trends, and color choices can either focus attention or compete for it. As we explore these concepts, we gain valuable tools for effective communication through visual storytelling. In the dynamic world of business intelligence, choosing the right tool can significantly impact data analysis and decision-making. Power BI and Tableau stand out as two prominent players, each with their unique strengths.
