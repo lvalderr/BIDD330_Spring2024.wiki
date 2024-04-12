@@ -57,5 +57,6 @@ o	Power BI is the most popular BI tool, followed closely by Tableau. [Power BI, 
 5.	Cost:
 o	Power BI offers a free version (Power BI Desktop) and paid plans (Power BI Pro and Premium).
 o	Tableau has a higher upfront cost but offers a free public version (Tableau Public) and paid licenses (Tableau Creator, Explorer, and Viewer).
-Summary
+
+# Summary
 To recap, these insights highlight the power of data visualization. Using multiple graphs enhances clarity, sorting data aids in identifying trends, and color choices can either focus attention or compete for it. As we explore these concepts, we gain valuable tools for effective communication through visual storytelling. In the dynamic world of business intelligence, choosing the right tool can significantly impact data analysis and decision-making. Power BI and Tableau stand out as two prominent players, each with their unique strengths.
