@@ -8,7 +8,20 @@ HW2
 ## Intro
 In the dynamic world of business intelligence, choosing the right tool can significantly impact data analysis and decision-making. **Power BI** and **Tableau** stand out as two prominent players, each with its unique strengths. This document addresses some of the basic differences between Power BI and Tableau in addition to some interesting subjects regarding visualization I recently explored in [StoryTellingWithData.com](https://www.storytellingwithdata.com/blog) blog.
 
-## What I learned
+## What I Learned from Developing Tableau Dashboard
+### Connection
+### Data Model
+### Measures
+### Deployment
+
+## Questions for Guest Speaker
+1.	Why is data visualization important?
+2.	What is the primary difference between Tableau and traditional BI tools?
+3.	What criteria should be considered when selecting a visualization solution? 
+4.	In your experience, which formula expression language, DAX/MDX is user-friendly, and efficient?
+5.	Between Power BI and Tableau, which performs better with large data size, and complex measures?
+
+## Blog Overview
 The three topics reviewed in [StoryTellingWithData.com](https://www.storytellingwithdata.com/blog) blog include: _It’s Okay to Use Multiple Graphs, Order In The Sort,_ and _Use Color To Focus or To Compete for Attention_.  
 
 ### It’s Okay to Use Multiple Graphs
@@ -34,7 +47,6 @@ In my opinion, color plays a pivotal role in data visualization. Colors evoke em
 
 ## Differences between Power BI and Tableau
 Table 1 below shows a contrast of the basic differences between Power BI and Tableau.
-![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod2Figures/PowerBI_Tableau_Comparison.png)
 
 ## Summary
 To recap, these insights highlight the power of data visualization. Using multiple graphs enhances clarity, sorting data aids in identifying trends, and color choices can either focus attention or compete for it. As we explore these concepts, we gain valuable tools for effective communication through visual storytelling. In the dynamic world of business intelligence, choosing the right tool can significantly impact data analysis and decision-making. Power BI and Tableau stand out as two prominent players, each with their unique strengths.
