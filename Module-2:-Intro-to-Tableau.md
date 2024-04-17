@@ -66,7 +66,7 @@ In my opinion, color plays a pivotal role in data visualization. Colors evoke em
 ## Differences between Power BI and Tableau
 **Table 1** below shows a contrast of the basic differences between Power BI and Tableau.
 
-
+![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod2Figures/Table1.png)
 
 ## Summary
 To recap, these insights highlight the power of data visualization. Using multiple graphs enhances clarity, sorting data aids in identifying trends, and color choices can either focus attention or compete for it. As we explore these concepts, we gain valuable tools for effective communication through visual storytelling. In the dynamic world of business intelligence, choosing the right tool can significantly impact data analysis and decision-making. Power BI and Tableau stand out as two prominent players, each with their unique strengths.
