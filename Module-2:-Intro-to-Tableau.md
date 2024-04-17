@@ -10,9 +10,19 @@ In the dynamic world of business intelligence, choosing the right tool can signi
 
 ## What I Learned from Developing Tableau Dashboard
 ### Connection
+The first step is to set up a connection to the MS SQL Server and the database to which in this case is Black_Unemployment. Enter username and password as shown in figure 1. Also shown in figure 1 is the type of connection which is extract and it will update the data every time it is refreshed.
+
 ### Data Model
+Once the connection is established then the dimension tables are joined with fact tables as shown in figure 2.
+
 ### Measures
+There were two measures created for this project. One is count of FactCovidKey and count of FactUnemploymentKey. The syntax is shown in figure 3.
+
 ### Deployment
+As shown in figure 4, go to file/Export Packaged Workbook and save in the Deploy folder. The file will have a file type .twbx which is a zipped archive that bundles together the following:
+•	The original .twb file (with selections and layout).
+•	The data source(s) used by the workbook (extracts or live connections).
+•	Any other external files associated with the workbook (such as background images).
 
 ## Questions for Guest Speaker
 1.	Why is data visualization important?
