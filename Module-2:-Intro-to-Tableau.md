@@ -17,14 +17,20 @@ The first step is to set up a connection to the MS SQL Server and the database t
 ### Data Model
 Once the connection is established then the dimension tables are joined with fact tables as shown in figure 2.
 
+![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod2Figures/Figure2.png)
+
 ### Measures
 There were two measures created for this project. One is count of FactCovidKey and count of FactUnemploymentKey. The syntax is shown in figure 3.
+
+![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod2Figures/Figure3.png)
 
 ### Deployment
 As shown in figure 4, go to file/Export Packaged Workbook and save in the Deploy folder. The file will have a file type .twbx which is a zipped archive that bundles together the following:  
 1.	The original .twb file (with selections and layout).
 2.	The data source(s) used by the workbook (extracts or live connections).
 3.	Any other external files associated with the workbook (such as background images).
+
+![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod2Figures/Figure4.png)
 
 ## Questions for Guest Speaker
 1.	Why is data visualization important?
