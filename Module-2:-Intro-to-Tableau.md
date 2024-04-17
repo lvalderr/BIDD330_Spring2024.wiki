@@ -10,7 +10,7 @@ In the dynamic world of business intelligence, choosing the right tool can signi
 
 ## What I Learned from Developing Tableau Dashboard
 ### Connection
-The first step is to set up a connection to the MS SQL Server and the database to which in this case is Black_Unemployment. Enter username and password as shown in **figure 1**. Also shown in figure 1 is the type of connection which is extract and it will update the data every time it is refreshed.
+The first step is to set up a connection to the MS SQL Server and the database to which in this case is Black_Unemployment. Enter the required general information as shown in **figure 1**. Also shown in figure 1 is the type of connection which is extract and it will update the data every time it is refreshed.
 
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod2Figures/Figure1.png)
 
