@@ -19,10 +19,10 @@ Once the connection is established then the dimension tables are joined with fac
 There were two measures created for this project. One is count of FactCovidKey and count of FactUnemploymentKey. The syntax is shown in figure 3.
 
 ### Deployment
-As shown in figure 4, go to file/Export Packaged Workbook and save in the Deploy folder. The file will have a file type .twbx which is a zipped archive that bundles together the following:
-•	The original .twb file (with selections and layout).
-•	The data source(s) used by the workbook (extracts or live connections).
-•	Any other external files associated with the workbook (such as background images).
+As shown in figure 4, go to file/Export Packaged Workbook and save in the Deploy folder. The file will have a file type .twbx which is a zipped archive that bundles together the following:  
+1.	The original .twb file (with selections and layout).
+2.	The data source(s) used by the workbook (extracts or live connections).
+3.	Any other external files associated with the workbook (such as background images).
 
 ## Questions for Guest Speaker
 1.	Why is data visualization important?
