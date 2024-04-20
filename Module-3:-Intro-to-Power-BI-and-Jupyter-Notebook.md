@@ -23,6 +23,7 @@ Once the Raw_BingCovid and Raw_Unemployment data sets are in the Maroon_Lvalderr
 Figure 4 shows the content of the tables while figure 5 shows the database completed with tables, and stored procedures.
 
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod3Figures/Figure4.png)
+![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod3Figures/Figure5.png)
 
 ## Export Backup File
 The steps to export Maroon_Lvalderrama database as a backup are:
