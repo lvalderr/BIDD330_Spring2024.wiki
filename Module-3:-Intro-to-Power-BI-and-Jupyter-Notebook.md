@@ -31,6 +31,8 @@ The steps to export Maroon_Lvalderrama database as a backup are:
 2.	Export Data-tier Application.
 3.	Select the folder where the backup file will be saved and click next. Once the operation is complete, the export wizard will show “Operation Complete” green checkmark as shown in figure 6.
 
+![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod3Figures/Figure6.png)
+
 ## Python & Jupyter Notebook
 ### Choosing Jupyter Notebook to Develop the Final Project
 ## Recommending Databricks Demo for this certificate
