@@ -13,7 +13,7 @@ This document covers the steps to import raw .csv files into the UW student SQL 
 3.	In this project there were two data files imported into my Maroon_Lvalderrama database. One was Raw_Unemployment.csv while the other was Raw_BingCovid.csv.  
 
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod3Figures/Figure1.png)
-
+![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod3Figures/Figure2.png)
 
 ### ETL Process
 Once the Raw_BingCovid and Raw_Unemployment data sets are in the Maroon_Lvalderrama database, then the next step is creating the tables leveraging the raw data. The tables are FactCovid, FactUnemployment, DimState, DimCountry and DimDate. Note that DimDate is the exception as it is not leveraged from the raw datasets. The creation of the tables and how they are filled is by utilizing stored procedures. Figure 3 shows the ETL Process Sprocs created for this project. Notice the number of rows that have been affected by the run as well as the date/time stamp of the data load. The code is not presented in this document. However, the file where the code is located is named Maroon_Lvalderrama.sql.
