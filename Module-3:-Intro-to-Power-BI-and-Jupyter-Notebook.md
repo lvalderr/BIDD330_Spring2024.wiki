@@ -34,7 +34,38 @@ The steps to export Maroon_Lvalderrama database as a backup are:
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod3Figures/Figure6.png)
 
 ## Python & Jupyter Notebook
+### Connecting to SQL Server and Importing the Database  
+As seen in the Jupyter code below (Figure 7), to import data from SQL Server it is necessary to:  
+1.	Establish the connection to the server. In this case, the server is the UW student’s server.   
+2.	Identify the database. In this case, Maroon_Lvalderrama.   
+3.	Enter user ID, and password.  
+4.	Insert the select statement. In this case, I’m selecting the top 10 rows from FactUnemployment.  
+
+`# are going to write python statement here
+
+import pyodbc 
+conn = pyodbc.connect('DRIVER={SQL Server};SERVER=uwc-studentsql.continuum.uw.edu\\uwcbiddsql;DATABASE=Maroon_Lvalderrama;UID=Lvalde;PWD=*****')
+###conn = pyodbc.connect('DRIVER={ODBC Driver 18 for SQL Server};SERVER=test;DATABASE=test;UID=user;PWD=password')
+
+cursor = conn.cursor()
+cursor.execute("SELECT TOP 10 * FROM [dbo].[FactUnemployment]")
+for i in cursor:
+    print(i)`  
+
+
+
+### Putting the dataset into Pandas dataframe
+The Jupyter code below (Figure8) is a demonstration of creating a dataframe with the FactUnemployment dataset that was previously imported into Jupyter Notebook. The dataframe selects the ‘State’, sums the ‘InitialClaims’ from FactUnemployment and puts it into a new column name ‘ClaimsYTD’.  
+
+`dataframeUnemployment = pd.read_sql("SELECT U.[State], SUM(U.[Initial Claims]) [ClaimsYTD] FROM [dbo].[FactUnemployment] U GROUP BY U.[State];", conn)
+print(dataframeUnemployment)`
+
+### Saving the Jupyter Notebook File  
+Lastly, save the file in the chosen file directory using code as shown in figure 9.
+
 ### Choosing Jupyter Notebook to Develop the Final Project
+Given that my exposure to coding has been primarily in SQL I would rather develop the final project in SQL. However, it would be a good challenge to develop some parts of the final project in Jupyter Notebook to build up the experience. I find SQL a bit more user friendly than Jupyter. 
+
 ## Recommending Databricks Demo for this certificate
 I would recommend a demo of Databricks as it is a powerful platform designed for managing and analyzing large datasets using Apache Spark open-source big data processing engine.  
 
