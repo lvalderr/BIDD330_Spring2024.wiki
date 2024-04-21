@@ -52,7 +52,7 @@ cursor.execute("SELECT TOP 10 * FROM [dbo].[FactUnemployment]")
 for i in cursor:
     print(i)`  
 
-
+![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod3Figures/Figure7.png)
 
 ### Putting the dataset into Pandas dataframe
 The Jupyter code below (Figure8) is a demonstration of creating a dataframe with the FactUnemployment dataset that was previously imported into Jupyter Notebook. The dataframe selects the ‘State’, sums the ‘InitialClaims’ from FactUnemployment and puts it into a new column name ‘ClaimsYTD’.  
@@ -60,8 +60,15 @@ The Jupyter code below (Figure8) is a demonstration of creating a dataframe with
 `dataframeUnemployment = pd.read_sql("SELECT U.[State], SUM(U.[Initial Claims]) [ClaimsYTD] FROM [dbo].[FactUnemployment] U GROUP BY U.[State];", conn)
 print(dataframeUnemployment)`
 
+![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod3Figures/Figure8.png)
+
 ### Saving the Jupyter Notebook File  
-Lastly, save the file in the chosen file directory using code as shown in figure 9.
+Lastly, save the file in the chosen file directory using code as shown in the code below (figure 9).
+
+`## Save the file to my C:\BIDD\330\BIDD330_HW3_lvalderrama\ folder
+%notebook "C:\BIDD\330\BIDD330_HW3_lvalderrama\Jupyter Notebook\HW3_lvalderrama.ipynb"`
+
+![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod3Figures/Figure9.png)
 
 ### Choosing Jupyter Notebook to Develop the Final Project
 Given that my exposure to coding has been primarily in SQL I would rather develop the final project in SQL. However, it would be a good challenge to develop some parts of the final project in Jupyter Notebook to build up the experience. I find SQL a bit more user friendly than Jupyter. 
