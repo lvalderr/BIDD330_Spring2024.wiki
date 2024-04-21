@@ -41,16 +41,13 @@ As seen in the Jupyter code below (Figure 7), to import data from SQL Server it 
 3.	Enter user ID, and password.  
 4.	Insert the select statement. In this case, I’m selecting the top 10 rows from FactUnemployment.  
 
-`# are going to write python statement here
-
-import pyodbc 
-conn = pyodbc.connect('DRIVER={SQL Server};SERVER=uwc-studentsql.continuum.uw.edu\\uwcbiddsql;DATABASE=Maroon_Lvalderrama;UID=Lvalde;PWD=YF>*6mL3E5u}')
+ `import pyodbc 
+conn = pyodbc.connect('DRIVER={SQL Server};SERVER=uwc-studentsql.continuum.uw.edu\\uwcbiddsql;DATABASE=Maroon_Lvalderrama;UID=***;PWD=***')
 ###conn = pyodbc.connect('DRIVER={ODBC Driver 18 for SQL Server};SERVER=test;DATABASE=test;UID=user;PWD=password')
-
 cursor = conn.cursor()
 cursor.execute("SELECT TOP 10 * FROM [dbo].[FactUnemployment]")
 for i in cursor:
-    print(i)`  
+    print(i)`
 
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod3Figures/Figure7.png)
 
