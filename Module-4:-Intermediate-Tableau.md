@@ -1,1 +1,37 @@
-Placeholder Mod4
+Luis Valderrama  
+April 27, 2024  
+BIDD 330 A Sp 24  
+HW4  
+
+# Intermediate/Advanced Tableau
+## Intro
+Creating an effective dashboard involves more than just visualizing data; it’s about telling a compelling story. A well-designed dashboard provides actionable insights, facilitates decision-making, and enhances user experience. This document covers the components of an intermediate dashboard designed in Tableau, including connection, and building the data model, visualization of the data by utilizing table calculations, trend charts and benchmarking with level of detail expressions (LOD).  
+
+## Creating the Tableau Desktop Application Dashboard
+### Connection
+The first step is to set up a connection to the MS SQL Server and the database to which in this case is Black_Unemployment. Enter the required general information as shown in **figure 1**. Also shown in figure 1 is the type of connection which is extract and it will update the data every time it is refreshed.  
+
+### Building the Data Model
+Once the connection is established then the dimension tables are joined with fact table as shown in **figure 2**.  
+
+## Data Visualization
+### Table Calculation
+Table calculations allow computations on aggregated data within a visualization. In this project I used three calculations, Running Total, Moving Average and Percentage of Confirmed Cases as shown in **figure 3**.  
+1.	**Running Total**. The line chart represents a running total of the confirmed change cases by state and quarter.
+2.	**Moving Average**. The line chart represents a moving average of the confirmed change cases by state and quarter.
+3.	**Percentage of Confirmed Cases Change**. The measure used in the map visual computes the current value as a percentage of the total by state and county.  
+
+
+
+### Trend chart
+Trend charts reveal patterns, fluctuations, and seasonality in the data. The type of trend chart selected for this project is the Line chart which is ideal for showing continuous trend over time. **Figure 4** shows the trend of **Death Change** and **Confirmed Cases Change** on a month-to-month basis. Note that the lines can be combined into one chart or split into two as shown in figure 4.  
+
+
+ 
+### Benchmarking With Level of Detail Expression LOD
+LODs allow to control the granularity of  the calculations. They are used to compare data against a fixed benchmark, analyze performance relative to specific dimensions. The two LOD calculated for this project are **Fixed Benchmark Country Death Rate** which is visualized with a map and **Find Death Rate Range** for Each State which is visualized by bar chart with added circles as shown in **figure 5**. Note that there are number of intermediate to advanced measures that were created for these visuals in the dashboard.  
+
+
+
+## Summary
+To recap, effective dashboard development involves more than just visualizing data; it’s about telling a compelling story that provides actionable insights, facilitates decision-making, and enhances user experience. As seen in this document, the visuals elected for this project include trend charts, bar charts, maps, and line charts as well as benchmarking with level of detail expressions (LOD).
