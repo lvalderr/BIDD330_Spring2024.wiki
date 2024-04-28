@@ -75,7 +75,7 @@ The default view that you first see in the Data Source page canvas is the logica
 •	Logical tables are like containers for physical tables  
 •	Level of detail is at the row level of the logical table  
 •	Logical tables remain distinct (normalized), not merged in the data source  
-**Figure 8 **below shows the Logical Layer Extract. This extract was not used in the dashboard project.  
+**Figure 8** below shows the Logical Layer Extract. This extract was not used in the dashboard project.  
 
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod4Figures/Figure8.png)
 
