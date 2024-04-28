@@ -14,7 +14,7 @@ The first step is to set up a connection to the MS SQL Server and the database t
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod4Figures/Figure1.png)
 
 ### Building the Multi-Table Relationship Data Model
-Once the connection is established then the dimension tables and fact table are added to the Tableau canvas to form the Multi-table Data Model as shown in **figure 2**. This Multi-table Data Model will be utilized to develop the dashboard. Note that there are two extractions that will be covered later in this document. One of the extraction layers will be logical while the other extraction layer will be physical.  
+Once the connection is established then the dimension tables and fact table are added to the Tableau canvas to form the Multi-table Data Model as shown in **figure 2**. This Multi-table Data Model will be utilized to develop the dashboard. Note that there will be three extraction methods that will be covered later in this document. The extraction layers will be Relationship Extract, Physical Extract and Logical Extract.   
 
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod4Figures/Figure2.png)
 
@@ -41,6 +41,16 @@ LODs allow to control the granularity of  the calculations. They are used to com
 [References for this section (including Logical, Physical Extracts) are from The Tableau Data Model (external link)](https://help.tableau.com/current/pro/desktop/en-us/datasource_datamodel.htm?source=productlink)
 
 ### Relationship Extract
+Relationships are a dynamic, flexible way to combine data from multiple tables for analysis. It is recommended to use relationships as the first approach to combining data because it makes data preparation and analysis easier and more intuitive.
+•	Are displayed as flexible noodles between logical tables
+•	Require you to select matching fields between two logical tables
+•	Do not require you to select join types
+•	Make all row and column data from related tables potentially available in the data source
+•	Maintain each table’s level of detail in the data source and during analysis
+•	Create independent domains at multiple levels. Tables aren’t merged together in the data source
+•	During analysis, create the appropriate joins automatically, based on the fields in use
+•	Do not duplicate aggregate values (when Performance Options are set to Many-to-Many)
+•	Keep unmatched measure values (When Performance Options are set to Some Records Match)
 **Figure 6** below shows the Relationship Extract which is the default and what was used to develop the visuals, measures in the dashboard project for this assignment.
 
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod4Figures/Figure6.png)
