@@ -13,8 +13,8 @@ The first step is to set up a connection to the MS SQL Server and the database t
 
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod4Figures/Figure1.png)
 
-### Building the Data Model
-Once the connection is established then the dimension tables are joined with fact table as shown in **figure 2**.  
+### Building the Multi-Table Relationship Data Model
+Once the connection is established then the dimension tables and fact table are added to the Tableau canvas to form the Multi-table Data Model as shown in **figure 2**. This Multi-table Data Model will be utilized to develop the dashboard. Note that there are two extractions that will be covered later in this document. One of the extraction layers will be logical while the other extraction layer will be physical.  
 
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod4Figures/Figure2.png)
 
