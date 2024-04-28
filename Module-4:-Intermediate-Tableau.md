@@ -50,7 +50,7 @@ Relationships are a dynamic, flexible way to combine data from multiple tables f
 •	Create independent domains at multiple levels. Tables aren’t merged together in the data source
 •	During analysis, create the appropriate joins automatically, based on the fields in use
 •	Do not duplicate aggregate values (when Performance Options are set to Many-to-Many)
-•	Keep unmatched measure values (When Performance Options are set to Some Records Match)
+•	Keep unmatched measure values (When Performance Options are set to Some Records Match)  
 **Figure 6** below shows the Relationship Extract which is the default and what was used to develop the visuals, measures in the dashboard project for this assignment.
 
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod4Figures/Figure6.png)
