@@ -37,5 +37,34 @@ LODs allow to control the granularity of  the calculations. They are used to com
 
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod4Figures/Figure5.png)
 
+## Data Extracts
+[References for this section (including Logical, Physical Extracts) are from The Tableau Data Model (external link)](https://help.tableau.com/current/pro/desktop/en-us/datasource_datamodel.htm?source=productlink)
+
+### Logical Extract
+The default view that you first see in the Data Source page canvas is the logical layer of the data source. You combine data in the logical layer using relationships (or noodles). 
+•	Relationships canvas in the Data Source page
+•	Tables that you drag here are called logical tables
+•	Logical tables can be related to other logical tables
+•	Logical tables are like containers for physical tables
+•	Level of detail is at the row level of the logical table
+•	Logical tables remain distinct (normalized), not merged in the data source
+
+Figure 6 below shows the Logical Layer Extract which is the default and what was used to develop the visuals, measures in the dashboard project for this assignment.
+
+![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod4Figures/Figure6.png)
+
+### Physical Extract
+Another method is the Physical layer. The data tables in the logical layer can be combined using joins and unions. 
+•	Join/Union canvas in the Data Source page
+•	Tables that you drag here are called physical tables
+•	Physical tables can be joined or unioned to other physical tables
+•	Double-click a logical table to see its physical tables
+•	Level of detail is at the row level of merged physical tables
+•	Physical tables are merged into a single, flat table that defines the logical table
+
+Figure 7 below shows the  Physical Layer Extract. This extract was not used in the dashboard project
+
+![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod4Figures/Figure7.png)
+
 ## Summary
 To recap, effective dashboard development involves more than just visualizing data; it’s about telling a compelling story that provides actionable insights, facilitates decision-making, and enhances user experience. As seen in this document, the visuals elected for this project include trend charts, bar charts, maps, and line charts as well as benchmarking with level of detail expressions (LOD).
