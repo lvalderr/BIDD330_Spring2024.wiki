@@ -57,24 +57,24 @@ Relationships are a dynamic, flexible way to combine data from multiple tables f
 
 ### Physical Extract
 Another method is the Physical layer. The data tables in the logical layer can be combined using joins and unions. 
-•	Join/Union canvas in the Data Source page
-•	Tables that you drag here are called physical tables
-•	Physical tables can be joined or unioned to other physical tables
-•	Double-click a logical table to see its physical tables
-•	Level of detail is at the row level of merged physical tables
-•	Physical tables are merged into a single, flat table that defines the logical table
-**Figure 7** below shows the Physical Layer Extract. This extract was not used in the dashboard project.
+•	Join/Union canvas in the Data Source page  
+•	Tables that you drag here are called physical tables  
+•	Physical tables can be joined or unioned to other physical tables  
+•	Double-click a logical table to see its physical tables  
+•	Level of detail is at the row level of merged physical tables  
+•	Physical tables are merged into a single, flat table that defines the logical table  
+**Figure 7** below shows the Physical Layer Extract. This extract was not used in the dashboard project.  
 
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod4Figures/Figure7.png)
 
 ### Logical Extract
-The default view that you first see in the Data Source page canvas is the logical layer of the data source. You combine data in the logical layer using relationships (or noodles). 
-•	Relationships canvas in the Data Source page
-•	Tables that you drag here are called logical tables
-•	Logical tables can be related to other logical tables
-•	Logical tables are like containers for physical tables
-•	Level of detail is at the row level of the logical table
-•	Logical tables remain distinct (normalized), not merged in the data source
+The default view that you first see in the Data Source page canvas is the logical layer of the data source. You combine data in the logical layer using relationships (or noodles).   
+•	Relationships canvas in the Data Source page  
+•	Tables that you drag here are called logical tables  
+•	Logical tables can be related to other logical tables  
+•	Logical tables are like containers for physical tables  
+•	Level of detail is at the row level of the logical table  
+•	Logical tables remain distinct (normalized), not merged in the data source  
 **Figure 8 **below shows the Logical Layer Extract. This extract was not used in the dashboard project.  
 
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod4Figures/Figure8.png)
