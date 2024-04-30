@@ -79,5 +79,10 @@ The default view that you first see in the Data Source page canvas is the logica
 
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod4Figures/Figure8.png)
 
+## Follow up Questions for Tableau Guest Speaker
+1.	Can you go over the different extracts, Relationship, logical and physical and when to use them.
+2.	Hide the tabs with the visuals and only make them visible when they are expanded from the dashboard.
+3.	The demo from a few weeks ago shows three datapoints that I did not see on the table and wanted to know how those datapoints were created. The data points are Adminregion1(Text Data), Admin2(Text Data) and WEEK(Last Updated). I noticed these as I was trying to recreate the dashboard from watching the recording.
+
 ## Summary
 To recap, effective dashboard development involves more than just visualizing data; it’s about telling a compelling story that provides actionable insights, facilitates decision-making, and enhances user experience. As seen in this document, the visuals elected for this project include trend charts, bar charts, maps, and line charts as well as benchmarking with level of detail expressions (LOD).
