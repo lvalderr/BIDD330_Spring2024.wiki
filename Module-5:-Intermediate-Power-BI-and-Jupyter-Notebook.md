@@ -23,6 +23,14 @@ The first step in this project is to identify the database, data views that will
 
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod5Figures/Figure6.png)
 
+### Slicer Sync
+Slicers are visual controls that allow users to filter data in a report. They provide an interactive way to narrow down information based on specific criteria. A Slicer is used when you want to ensure that when a user selects a value in a slicer on one page, it automatically affects the visuals on other related pages. Date is a common data point used in a slicer. Syn Slicer steps:  
+•	Create the slicers you want to sync across multiple pages.  
+•	Select the slicers by holding the Ctrl key and clicking on each one.  
+•	Right-click on one of the selected slicers and choose “Sync slicers”.  
+•	Now, the slicer selections will propagate to other pages where you’ve placed the same slicer.  
+**Figure 7** shows the Sync Slicer applied in this report.
+
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod5Figures/Figure7.png)
 
 ## Published Dashboard Report
