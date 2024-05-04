@@ -19,10 +19,10 @@ The first step in this project is to identify the database, data views that will
 
 ### Data Model
 The Data Model for this project as shown in figure 4 displays the dim views joined to the fact views. The joins are as follows:  
-•	vFactCovid is joined to vDimCountry on Country_Region and Country respectively.  
-•	vFactCovid is joined to vDimDate on Updated and TheDate respectively.  
-•	vFactUnemployment is joined to vDimDate on Filed Week Ended and TheDate respectively.  
-•	vFactUnemployment is joined to vDimState on State and State respectively.  
+•	**vFactCovid** is joined to **vDimCountry** on **Country_Region** and **Country** respectively.  
+•	**vFactCovid** is joined to **vDimDate** on **Updated** and **TheDate** respectively.  
+•	**vFactUnemployment** is joined to **vDimDate** on **Filed Week Ended** and **TheDate** respectively.  
+•	**vFactUnemployment** is joined to **vDimState** on **State** and **State** respectively.  
 Note that the relationship between the dim views and fact views are one-to-many  
 
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod5Figures/Figure4.png)
