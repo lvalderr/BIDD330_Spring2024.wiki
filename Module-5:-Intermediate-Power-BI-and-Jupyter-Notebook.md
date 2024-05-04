@@ -25,6 +25,9 @@ The first step in this project is to identify the database, data views that will
 
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod5Figures/Figure7.png)
 
+## Published Dashboard Report
+Follow [BIDD330 HW5 lvalderrama - Power BI Link](https://app.powerbi.com/groups/777f92d5-bef3-4145-92de-7ca2a66d192b/reports/fe9aff1b-6824-4b91-9cc7-691fa5e20820/ReportSectionb2a2a2c52f5749fabee7?experience=power-bi) to view the published report as shown in **figure 8**.
+
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod5Figures/Figure8.png)
 
 ## Summary
