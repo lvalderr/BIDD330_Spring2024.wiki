@@ -85,6 +85,23 @@ Follow [BIDD330 HW5 lvalderrama - Power BI Link](https://app.powerbi.com/groups/
 
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod5Figures/Figure8.png)
 
+## Data Science Workflow, Jupyter Notebook
+(Courtesy of the Data Scientist guest speaker from April 30th, 2024)  
+1.Frame Your Business Problem  
+2.Acquire/Query Data  
+3a.Clean Data / Feature Engineering  
+3b.Exploratory Analysis  
+4.Split Data into Train/Test or Cross validation  
+5.Scale your Data (if Necessary)  
+6.Train a Few Algorithms  
+7.Evaluate your models  
+8.Use Best Model to Make Predictions on Unlabeled/New Data    
+9.Backtest and Continually Evaluate How Well Your Model does on Fresh Data  
+
+**Figure 9** shows the updated connection to HW5  
+
+![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod5Figures/Figure9.png)
+
 ## Summary
 To recap, this technical manual document describes the process of creating a Power BI dashboard report for Black_Unemployment database. The steps covered in this document were 1) Identifying the Database, 2) Power BI File Setup, 3) Dashboard Development including Top N, Bookmarks, and Sync Slicers.
 
