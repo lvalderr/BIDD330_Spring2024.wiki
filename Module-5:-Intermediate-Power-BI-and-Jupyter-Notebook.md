@@ -10,3 +10,19 @@ This technical manual document describes the process of creating a Power BI dash
 
 ## Identifying the Database
 The first step in this project is to identify the database, data views that will need to be brought into Power BI to create visualizations. **Figure 1** shows the Black_Unemployment database and its tables. 
+
+https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod5Figures/Figure1.png
+
+https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod5Figures/Figure2.png
+
+https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod5Figures/Figure3.png
+
+https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod5Figures/Figure4.png
+
+https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod5Figures/Figure5.png
+
+https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod5Figures/Figure6.png
+
+https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod5Figures/Figure7.png
+
+https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod5Figures/Figure8.png
