@@ -27,6 +27,8 @@ The first step in this project is to identify the database, data views that will
 
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod5Figures/Figure8.png)
 
+## Summary
+To recap, this technical manual document describes the process of creating a Power BI dashboard report for Black_Unemployment database. The steps covered in this document were 1) Identifying the Database, 2) Power BI File Setup, 3) Dashboard Development including Top N, Bookmarks, and Sync Slicers.
 
 
 
