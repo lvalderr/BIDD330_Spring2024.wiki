@@ -27,7 +27,9 @@ There were two bookmarks created for this report, Home Page and Admin Page. Step
 •	Go to the View tab and enable the Bookmarks pane.  
 •	Click Add in the Bookmarks pane to create a new bookmark.  
 •	Customize the bookmark’s name and properties.  
+
 **Important! to note that the bookmarks MUST be updated every time there are changes to the objects that the bookmark is connected to. Otherwise, the bookmark will not perform effectively.**  
+
 **Figure 6** shows the bookmarks created for this report.  
 
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod5Figures/Figure6.png)
@@ -38,6 +40,7 @@ Slicers are visual controls that allow users to filter data in a report. They pr
 •	Select the slicers by holding the Ctrl key and clicking on each one.  
 •	Right-click on one of the selected slicers and choose “Sync slicers”.  
 •	Now, the slicer selections will propagate to other pages where you’ve placed the same slicer.  
+
 **Figure 7** shows the Sync Slicer applied in this report.
 
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod5Figures/Figure7.png)
