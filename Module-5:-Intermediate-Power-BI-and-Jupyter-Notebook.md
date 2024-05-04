@@ -19,6 +19,12 @@ The first step in this project is to identify the database, data views that will
 
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod5Figures/Figure4.png)
 
+### Visuals
+As shown in **figure 5** the visuals selected for this project are donut charts, and cards.  
+•	The Donut chart is used to compare the count of rows to the grand total of rows which is presented in the center of the chart by way of a card visual.  
+•	The Card visuals depict the KPIs for this project such as count of unemployment claims, deaths, and confirmed cases of covid.  
+•	Top N Analysis was performed and displayed on these visuals. Top N Analysis allows you to quickly pinpoint significant data points and make informed decisions based on those insights.  
+
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod5Figures/Figure5.png)
 
 ### Bookmarks
