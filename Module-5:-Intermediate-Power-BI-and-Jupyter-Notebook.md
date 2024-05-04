@@ -1,1 +1,12 @@
-Placeholder Mod5
+Luis Valderrama  
+May 4, 2024  
+BIDD 330 A Sp 24  
+HW5  
+[Link to Published BIDD330 HW5 lvalderrama - Power BI Report](https://app.powerbi.com/groups/777f92d5-bef3-4145-92de-7ca2a66d192b/reports/fe9aff1b-6824-4b91-9cc7-691fa5e20820/ReportSectionb2a2a2c52f5749fabee7?experience=power-bi)  
+
+# Intermediate Power BI & Jupyter Notebook
+## Intro
+This technical manual document describes the process of creating a Power BI dashboard report for Black_Unemployment database. The steps covered in this document are 1) Identifying the Database, 2) Power BI File Setup, 3) Dashboard Development including Top N, Bookmarks, and Sync Slicers.
+
+## Identifying the Database
+The first step in this project is to identify the database, data views that will need to be brought into Power BI to create visualizations. **Figure 1** shows the Black_Unemployment database and its tables. 
