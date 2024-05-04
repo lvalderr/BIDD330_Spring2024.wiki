@@ -21,6 +21,15 @@ The first step in this project is to identify the database, data views that will
 
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod5Figures/Figure5.png)
 
+### Bookmarks
+There were two bookmarks created for this report, Home Page and Admin Page. Steps to create bookmarks:  
+•	Arrange your visuals, filters, and slicers to create the desired view.  
+•	Go to the View tab and enable the Bookmarks pane.  
+•	Click Add in the Bookmarks pane to create a new bookmark.  
+•	Customize the bookmark’s name and properties.  
+Important! to note that the bookmarks MUST be updated every time there are changes to the objects that the bookmark is connected to. Otherwise, the bookmark will not perform effectively.  
+**Figure 6 **shows the bookmarks created for this report.  
+
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod5Figures/Figure6.png)
 
 ### Slicer Sync
