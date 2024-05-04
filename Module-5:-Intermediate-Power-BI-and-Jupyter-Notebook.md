@@ -12,6 +12,15 @@ This technical manual document describes the process of creating a Power BI dash
 The first step in this project is to identify the database, data views that will need to be brought into Power BI to create visualizations. **Figure 1** shows the Black_Unemployment database and its tables. 
 
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod5Figures/Figure1.png)
+Dashboard Development
+This step involves getting the data from SQL Server, loading the extraction layers to the data model, creating measures, and developing the visuals. 
+Getting the Data
+1.	Go to Get Data from the top menu. 
+2.	Select SQL Server.
+3.	Enter the Server name and optionally enter the Database name.
+4.	Select the Database Objects.
+5.	Load the data. Optionally, you could Transform and then load the data.
+Figure 2 shows the steps outlined above.
 
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod5Figures/Figure2.png)
 ### Data Views
