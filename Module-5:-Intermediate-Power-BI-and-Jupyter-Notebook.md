@@ -14,6 +14,15 @@ The first step in this project is to identify the database, data views that will
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod5Figures/Figure1.png)
 
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod5Figures/Figure2.png)
+Data Views
+•	vDimCountry. Provides Country information.
+•	vDimDate. Provides data such as short date, day, and month name, first of the month and last of the year. 
+•	vDimState. Provides State information.
+•	vFactCovid. Provides covid related information.
+•	vFactUnemployment. This table provides information such as filed week end, reflecting week ended and state.
+•	Project_Measures. This table stores measures created for the admin section of this dashboard.
+•	Top_Five_Measure. This table stores measures created to present relevant information regarding the top 5 information. 
+Figure 3 shows the collection of tables that were acquired from the Black_Unemployment database.
 
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod5Figures/Figure3.png)
 
