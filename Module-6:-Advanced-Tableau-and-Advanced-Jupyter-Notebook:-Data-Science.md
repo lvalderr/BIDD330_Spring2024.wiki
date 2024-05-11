@@ -49,4 +49,4 @@ After all drill down filters, parameters and actions are set, the user can selec
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod6Figures/Figure8.png)
 
 ## Summary
-To recap, effective dashboard development involves more than just visualizing data; it’s about telling a compelling story that provides actionable insights, facilitates decision-making, and enhances user experience. As seen in this document, the visuals elected for this project include trend charts, bar charts, maps, and line charts as well as benchmarking with level of detail expressions (LOD).
+To recap, effective dashboard development involves more than just visualizing data; it’s about telling a compelling story that provides actionable insights, facilitates decision-making, and enhances user experience. As seen in this document, the visuals elected for this project include trend charts, bar charts, maps, and line charts as well as benchmarking with level of detail expressions (LOD). The dashboard employs the use of dynamic Parameters and Filtering.
