@@ -10,33 +10,33 @@ Creating an effective dashboard involves more than just visualizing data; it’s
 
 ## Creating the Tableau Desktop Application Dashboard
 ### Establishing the Connection
-The first step is to set up a connection to the MS SQL Server and the database to which in this case is Black_Unemployment. Enter the required general information as shown in **figure 1**. Also shown in **figure 1** is the type of connection which is extract and it will update the data every time it is refreshed.  
+The first step is to set up a connection to the MS SQL Server and the database to which in this case is **Black_Unemployment**. Enter the required general information as shown in **figure 1**. Also shown in **figure 1** is the type of connection which is extract and it will update the data every time it is refreshed.  
 
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod6Figures/Figure1.png)
 
 ### Building the Relationship Data Model
-Once the connection is established then the dimension tables and fact table are added to the Tableau canvas to form the Multi-table Data Model as shown in **figure 2**. This Multi-table Data Model will be utilized to develop the dashboard. Note that there will be three extraction methods that will be covered later in this document. The extraction layers will be Relationship Extract, Physical Extract and Logical Extract. 
+Once the connection is established then the dimension tables and fact table are added to the Tableau canvas to form the Multi-table Data Model as shown in **figure 2**. This Multi-table Data Model will be utilized to develop the dashboard. Note that there will be three extraction methods. The extraction layers will be Relationship Extract, Physical Extract and Logical Extract. 
 
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod6Figures/Figure2.png)
 
 ## Data Visualization
 In this assignment I created a series of measures, filters and parameters to better slice and dice the data.  
 
-### Compound Filter
-In this example I applied filters for State (Admin_Region_1) and County (Admin Region 2), followed by a parameter filter for distance from the benchmark which in this case is King County and compounded the filter with a State Parameter to elect Washington State in this case. **Figure 3** shows the filters including parameter filters.  
+### Compounded Filter
+In this example I applied filters for **State (Admin_Region_1)** and **County (Admin Region 2)**, followed by a parameter filter for distance from the benchmark which in this case is King County and compounded the filter with a State Parameter to elect Washington State in this case. **Figure 3** shows the filters including parameter filters.  
 
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod6Figures/Figure3.png)
 
-The filter set up applies to the three visuals shown in **figure 4**. The name of the visuals are: Farthest Counties to King County, Cumulative Cases and Death Rates, Deth Rate Farthest Counties to Parameter County. The three visuals are integrated into one dashboard named HW6_Compound_Filter.  
+The filter set up applies to the three visuals shown in **figure 4**. The name of the visuals are: Farthest Counties to King County, **Cumulative Cases and Death Rates, Deth Rate Farthest Counties to Parameter County**. The three visuals are integrated into one dashboard named **HW6_Compound_Filter**.  
 
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod6Figures/Figure4.png)
 
 ### Parameters
-There are two primary parameters in this project, one is the Display Level parameter which targets State and County levels while the State parameter is a freeform parameter where the user can enter the name of any state as shown in **figure 5**.  
+There are two primary parameters in this project, one is the **Display Level Parameter** which targets State and County levels while the **State Parameter** is a freeform parameter where the user can enter the name of any state as shown in **figure 5**.  
 
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod6Figures/Figure5.png)
 
-The State Parameter is applied to the visual under Actions. **Figure 6** shows the Action for State Parameter which displays the name of the dashboard, sheet, source field among other items  
+The **State Parameter** is applied to the visual under Actions. **Figure 6** shows the Action for State Parameter which displays the name of the dashboard, sheet, source field among other items  
 
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod6Figures/Figure6.png)
 
