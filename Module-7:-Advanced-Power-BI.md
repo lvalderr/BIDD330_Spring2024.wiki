@@ -24,7 +24,36 @@ Next step is to explore the data by looking at the tables available, reviewing t
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod7Figures/Figure3.png)
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod7Figures/Figure4.png)
 
+### Question 1 Percentage of Total Spent
+**Figure 5** below shows the query to solve the Percentage of Total Spent question.  
 
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod7Figures/Figure5.png)
+
+### Question 2 New and Existing Users
+**Figure 6** below shows the query to solve the Percentage of Total Spent question.  
+
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod7Figures/Figure6.png)
+
+## Power BI Dashboard
+File Set Up
+1. Create the Power BI file by opening the application.
+2. Name the file in accordance with the naming conventions to which in this case the file name is BIDD330 HW7 lvalde.
+3. Sign on to Power BI using my UW student credentials.
+Getting the Data
+1.	 Go to Get Data from the top menu. 
+2.	Select SQL Server
+3.	Enter the Server name and optionally enter the Database name.
+4.	Select the Database Objects.
+5.	Load the data. Optionally, you could Transform and then load the data.
+Figure 7 shows the steps outlined above.  
+
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod7Figures/Figure7.png)
+
+### Drill Through
+### Worldwide
+### Overview Chart
+
+## Summary
+To recap, in this module I developed one Power BI dashboard and performed two SQL quizzes. The Power BI dashboard includes features such as Drill through, bookmarks, slicers, filters among others. The data used for the dashboard is from Black_Unemployment.
+
+
