@@ -14,4 +14,11 @@ In this module I developed a Power BI dashboard and performed two SQL quizzes. T
 2.	Browse the location of the .bacpac file and click next.
 3.	Name the Database, click next to review. 
 4.	After reviewing, click finish. Once the operation is complete, a message will be shown as seen in **figure 1**. 
- 
+
+![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod7Figures/Figure1.png)
+![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod7Figures/Figure2.png)
+![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod7Figures/Figure3.png)
+![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod7Figures/Figure4.png)
+![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod7Figures/Figure5.png)
+![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod7Figures/Figure6.png)
+![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod7Figures/Figure7.png)
