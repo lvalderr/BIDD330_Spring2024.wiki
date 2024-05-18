@@ -50,7 +50,7 @@ Figure 7 shows the steps outlined above.
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod7Figures/Figure7.png)
 
 ### Drill Through
-The steps to set up HW7_Drill_Through_Unemployment Figure 8:
+The steps to set up HW7_Drill_Through_Unemployment **Figure 8**:
 1.	**Duplicated the existing page in order to bring the navigation pane formatting:**  
 o	Renamed the new page to HW7_Drill_Through_Unemployment.  
 o	Added visuals (cards, matrix, map) which are relevant to the project.  
@@ -62,7 +62,7 @@ o	Added the datapoints (Country, Confirmed, Fact Covid Unemployment) that are al
 4.	**Set Up Filters:**  
 o	Since the goal is to be able to drill through by county. Specifically, The United States selected Country from the Drill Through pane, expanded the filters and selected United States. This ensures that when you drill through to this page, the visuals are specific to the country I selected.  
 5.	**The Back Button:**  
-o	By default, Power BI creates a back button visual as shown in figure 8 that allows users to return to the original source report page.  
+o	By default, Power BI creates a back button visual as shown in **figure 8** that allows users to return to the original source report page.  
 
 ![](https://github.com/lvalderr/BIDD330_Spring2024/blob/main/BIDD330Mod7Figures/Figure8.png)
 
